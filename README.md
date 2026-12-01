@@ -1,6 +1,6 @@
 # lookalike-audience
 
-![status: work in progress](https://img.shields.io/badge/status-work%20in%20progress-orange)
+![status: v0.1 under review](https://img.shields.io/badge/status-v0.1%20under%20review-yellow))
 [![tests](https://github.com/elenasorrentino10/lookalike-audience/actions/workflows/tests.yml/badge.svg)](https://github.com/elenasorrentino10/lookalike-audience/actions/workflows/tests.yml)
 ![license: MIT](https://img.shields.io/badge/license-MIT-blue)
 
