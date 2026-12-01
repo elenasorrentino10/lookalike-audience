@@ -1,10 +1,15 @@
 version: 2
 updates:
   - package-ecosystem: pip
-    directory: /
+    directory: "/"
     schedule:
       interval: monthly
+    # requirements are minimum versions (Python 3.10 support): raise them only when needed
+    versioning-strategy: increase-if-necessary
   - package-ecosystem: github-actions
-    directory: /
+    directory: "/"
     schedule:
       interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
